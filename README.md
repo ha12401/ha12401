@@ -17,6 +17,7 @@
   <a href="https://ha12401.github.io"><img src="https://img.shields.io/badge/Portfolio-ha12401.github.io-1b2434?style=for-the-badge&logo=astro&logoColor=36d6ec" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/hannamariam-teshome-aa5900303"><img src="https://img.shields.io/badge/LinkedIn-Hannamariam%20Teshome-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:hannamariamteshome67@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-b5ef78?style=for-the-badge&logo=gmail&logoColor=121a09" alt="Email" /></a>
+  <a href="https://ha12401.github.io/resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-36d6ec?style=for-the-badge&logo=readthedocs&logoColor=121a09" alt="Résumé (PDF)" /></a>
 </div>
 
 ---
@@ -198,6 +199,6 @@ Alongside the benchmark work I am strengthening the foundations underneath it, t
 
 <div align="center">
 
-**[Portfolio](https://ha12401.github.io)** · **[LinkedIn](https://www.linkedin.com/in/hannamariam-teshome-aa5900303)** · **[Email](mailto:hannamariamteshome67@gmail.com)**
+**[Portfolio](https://ha12401.github.io)** · **[Résumé](https://ha12401.github.io/resume.pdf)** · **[LinkedIn](https://www.linkedin.com/in/hannamariam-teshome-aa5900303)** · **[Email](mailto:hannamariamteshome67@gmail.com)**
 
 </div>
