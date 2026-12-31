@@ -42,16 +42,16 @@ Much of my recent work is about measuring AI. On **Project Eris** I build machin
 Designing, building and maintaining applications: application development, software design, Python.
 
 ### Machine Learning & Applied AI
-Applying machine learning to practical problems: machine learning, applied AI, ML benchmarks.
+Applying machine learning to practical problems: machine learning, reinforcement learning, applied AI, ML benchmarks.
 
 ### AI Agents & Automation
 Building AI agents and automated workflows: AI agents, automation, n8n.
 
 ### Model Evaluation & Benchmarking
-Measuring how well models and agents perform: model evaluation, benchmarking, agent evaluation.
+Measuring how well models and agents perform: LLM evaluation, RL environments, reward modeling, automated verification, error analysis, benchmark engineering.
 
 ### Python & Intelligent Systems
-Python as the core language for intelligent systems.
+Python as the core language for intelligent systems and experimental design.
 
 ---
 
@@ -64,6 +64,7 @@ Python as the core language for intelligent systems.
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
   <img src="https://img.shields.io/badge/Machine%20Learning-1b2434?style=flat-square&logo=scikitlearn&logoColor=36d6ec" alt="Machine learning" />
   <img src="https://img.shields.io/badge/AI%20Agents-1b2434?style=flat-square&logo=probot&logoColor=b5ef78" alt="AI agents" />
+  <img src="https://img.shields.io/badge/Reinforcement%20Learning-1b2434?style=flat-square&logo=openaigym&logoColor=36d6ec" alt="Reinforcement learning" />
 </div>
 
 ---
@@ -103,6 +104,10 @@ Workflow automation built with n8n, connecting apps and APIs into pipelines that
 - Eris: build evaluation challenges that test how AI agents approach real machine learning problems.
 - Olympus: build machine learning and coding challenges for AI agents.
 - Every challenge is scored automatically and has to pass review before it is accepted.
+- Design and evaluate RL environments that benchmark advanced AI models on reasoning, coding, planning and tool use.
+- Write reward functions, automated verifiers and evaluation pipelines that measure task completion and reliability.
+- Analyse model trajectories and evaluation results to find failure patterns and make tasks resistant to reward hacking.
+- Refine task specifications, reference solutions and verification logic so scoring stays correct, fair and reproducible.
 
 ## Education
 
